@@ -1,6 +1,6 @@
 # gnome-screenshort-cut-extension
 
-A simple shortcut button to call the native screenshot tool directly on your GNOME panel.
+A panel button for GNOME's native screenshot tool. Left-click: opens the native screenshot tool. Right-click: captures the screen instantly.
 
 ![Screenshot](screenshot.png)
 
