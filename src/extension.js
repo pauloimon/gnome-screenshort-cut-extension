@@ -23,7 +23,7 @@ export default class extends Extension {
     // Quick fix to GNOME 49+
     this._panelMenuButton.clear_actions()
 
-    this._panelMenuButton.connect('button-press-event', (_, event) => {
+    this._buttonPressHandlerId = this._panelMenuButton.connect('button-press-event', (_, event) => {
       switch (event.get_button()) {
         case Clutter.BUTTON_PRIMARY:
           Main.screenshotUI.open()
@@ -52,6 +52,11 @@ export default class extends Extension {
   }
 
   disable () {
+    if (this._buttonPressHandlerId) {
+      this._panelMenuButton.disconnect(this._buttonPressHandlerId)
+      this._buttonPressHandlerId = null
+    }
+
     this._panelMenuButton?.destroy()
     this._panelMenuButton = null
   }
