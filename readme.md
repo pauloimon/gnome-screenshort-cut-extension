@@ -7,13 +7,13 @@ A panel button for GNOME's native screenshot tool. Left-click: opens the native 
 ## Packing the extension
 
 ```sh
-gnome-extensions pack --out-dir=./dst --extra-source=indicator.js --force ./src
+gnome-extensions pack --out-dir=./dst --force ./src
 ```
 
 ## Install the extension
 
 ```sh
-gnome-extensions install --force ./dst/inout-indicator@pauloimon.shell-extension.zip
+gnome-extensions install --force ./dst/screenshort-cut@pauloimon.shell-extension.zip
 ```
 
 ## Testing the extension
